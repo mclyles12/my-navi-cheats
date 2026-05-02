@@ -15,3 +15,9 @@ Install navi:
 
 ```bash
 cargo install navi
+
+Add this repo:
+navi repo add mclyles12/my-navi-cheats
+navi repo refresh
+
+Run: navi
