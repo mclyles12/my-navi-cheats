@@ -1,0 +1,32 @@
+% files
+
+# list files
+ls -la
+
+# copy file
+cp <source> <destination>
+
+# move or rename file
+mv <source> <destination>
+
+% search
+
+# search text in files
+rg <text> <folder>
+
+# find files by name
+fd <name>
+
+% tmux
+
+# split pane left/right
+tmux split-window -h
+
+# split pane top/bottom
+tmux split-window -v
+
+# move pane right
+tmux select-pane -R
+
+# move pane left
+tmux select-pane -L
